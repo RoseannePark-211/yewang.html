@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>货币基金知识平台 | 完整版</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:PingFang SC,Microsoft YaHei,sans-serif}
+        body{background:#f5f7fa;color:#333;padding:20px}
+        .container{max-width:1000px;margin:0 auto}
+        .header{background:linear-gradient(135deg,#1677ff,#4096ff);color:#fff;text-align:center;padding:30px 20px;border-radius:16px;margin-bottom:25px}
+        .header h1{font-size:26px;margin-bottom:10px}
+        .header p{font-size:16px;opacity:.9}
+        .card{background:#fff;border-radius:16px;padding:28px;margin-bottom:24px;box-shadow:0 4px 12px rgba(0,0,0,0.05)}
+        .card h2{font-size:20px;color:#1677ff;margin-bottom:18px;border-left:5px solid #1677ff;padding-left:12px}
+        .card h3{font-size:16px;color:#333;margin:16px 0 10px}
+        .card p{line-height:1.8;margin-bottom:10px}
+        .grid-box{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:20px 0}
+        .grid-item{background:#f0f7ff;padding:18px;border-radius:12px;text-align:center}
+        .grid-item h4{color:#1677ff;margin-bottom:8px}
+        .table-box{width:100%;overflow-x:auto;margin:16px 0}
+        table{width:100%;border-collapse:collapse;background:#fafafa}
+        td,th{border:1px solid #eee;padding:12px;text-align:left}
+        th{background:#e8f3ff;color:#1677ff}
+        .quiz-area .question{margin:16px 0;padding:14px;background:#f9fafc;border-radius:10px}
+        .quiz-btn{background:#1677ff;color:#fff;border:none;padding:12px 24px;border-radius:10px;font-size:15px;cursor:pointer;margin-top:10px}
+        .result{display:none;background:#e8f3ff;padding:18px;border-radius:10px;margin-top:16px}
+        /* 闯关游戏样式 */
+        .game-container{text-align:center;padding:10px 0}
+        .game-info{display:flex;justify-content:center;gap:25px;margin-bottom:20px;font-size:16px}
+        .game-question{min-height:120px;padding:20px;background:#f7f8fc;border-radius:12px;margin-bottom:15px}
+        .opt-item{padding:10px 16px;background:white;border:1px solid #ddd;border-radius:8px;margin:8px 0;cursor:pointer}
+        .opt-item:hover{border-color:#1677ff;background:#e8f3ff}
+        .game-btn-box{display:flex;gap:15px;justify-content:center}
+        .start-btn,.reset-btn{padding:10px 22px;border-radius:8px;border:none;color:white;cursor:pointer}
+        .start-btn{background:#1677ff}
+        .reset-btn{background:#999}
+        .game-result{margin-top:15px;font-weight:bold;font-size:16px}
+        .right{color:#00b42a}
+        .wrong{color:red}
+        .tip{background:#fff7e6;border-left:4px solid #ff7d00;padding:12px 14px;margin:14px 0;border-radius:8px}
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- 头部 -->
+    <div class="header">
+        <h1>货币基金知识平台 · 完整版</h1>
+        <p>低风险理财入门｜全维度知识图解｜即时测验｜趣味闯关</p>
+    </div>
+
+    <!-- 一、货币基金基础概念 -->
+    <div class="card">
+        <h2>📘 一、货币基金基础概念</h2>
+        <p><strong>货币基金</strong>是一种<strong>开放式基金</strong>，专门投向<strong>低风险货币市场工具</strong>，具有高流动性、低风险、收益稳定、1元起购等特点，是普通大众最常用的闲钱理财工具。</p>
+        <h3>✅ 主要投资方向</h3>
+        <p>• 国债、金融债、央行票据<br>• 银行定期存款、大额存单<br>• 期限在1年以内的债券回购<br>• 高信用等级短期资产</p>
+        <h3>✅ 核心优势</h3>
+        <p>• 风险极低，历史几乎零违约<br>• 流动性强，支持快速赎回<br>• 0申购费、0赎回费<br>• 门槛极低，1元即可参与</p>
+    </div>
+
+    <!-- 二、知识可视化模块 -->
+    <div class="card">
+        <h2>📊 二、货币基金核心数据可视化</h2>
+        <div class="grid-box">
+            <div class="grid-item">
+                <h4>风险等级</h4>
+                <p>R1（极低风险）</p>
+            </div>
+            <div class="grid-item">
+                <h4>流动性</h4>
+                <p>T+0 快速赎回</p>
+            </div>
+            <div class="grid-item">
+                <h4>起投门槛</h4>
+                <p>1 元起投</p>
+            </div>
+            <div class="grid-item">
+                <h4>交易费率</h4>
+                <p>0 申购费 0 赎回费</p>
+            </div>
+            <div class="grid-item">
+                <h4>收益计算</h4>
+                <p>按日计息，复利增长</p>
+            </div>
+            <div class="grid-item">
+                <h4>适合人群</h4>
+                <p>新手｜备用金｜零钱理财</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 三、核心指标详解 -->
+    <div class="card">
+        <h2>📈 三、货币基金核心指标详解</h2>
+        <h3>1. 七日年化收益率</h3>
+        <p>最近7天的平均收益水平，折算成年化收益率，是最常用的参考指标。</p>
+        <h3>2. 万份收益</h3>
+        <p>每1万份货币基金当天的实际收益，公式：<br>当日收益 = 本金 ÷ 10000 × 当日万份收益</p>
+        <h3>3. 基金规模</h3>
+        <p>规模适中最好，太小易清盘，太大收益容易被摊薄。</p>
+        <h3>4. 申赎规则</h3>
+        <p>• T日15:00前买入 → T+1开始计息<br>• 快速赎回：多数平台当日到账<br>• 普通赎回：T+1到账</p>
+        <div class="tip">
+            <strong>小提示：</strong>周末、节假日收益正常计算，但申购赎回会顺延！
+        </div>
+    </div>
+
+    <!-- 四、对比表 -->
+    <div class="card">
+        <h2>📋 四、货币基金 VS 其他理财对比</h2>
+        <div class="table-box">
+            <table>
+                <tr><th>产品</th><th>风险</th><th>流动性</th><th>收益</th><th>门槛</th></tr>
+                <tr><td>货币基金</td><td>极低</td><td>极高</td><td>中等</td><td>1元</td></tr>
+                <tr><td>银行活期</td><td>极低</td><td>极高</td><td>很低</td><td>0元</td></tr>
+                <tr><td>银行定期</td><td>低</td><td>差</td><td>较高</td><td>50元起</td></tr>
+                <tr><td>债券基金</td><td>中低</td><td>中</td><td>较高</td><td>1元</td></tr>
+                <tr><td>股票基金</td><td>高</td><td>中</td><td>不确定</td><td>1元</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- 五、选购技巧 -->
+    <div class="card">
+        <h2>🎯 五、货币基金选购技巧</h2>
+        <p>1. <strong>看收益稳定性</strong>：优先选择近1年、3年收益排名靠前的产品<br>
+        2. <strong>看基金公司</strong>：优先大型、老牌基金公司，管理更稳健<br>
+        3. <strong>看规模</strong>：建议 20亿～200亿区间最佳<br>
+        4. <strong>看赎回速度</strong>：支持T+0快速赎回更方便<br>
+        5. <strong>看限制</strong>：注意单日快速赎回上限</p>
+    </div>
+
+    <!-- 六、常见误区 -->
+    <div class="card">
+        <h2>⚠️ 六、投资货币基金常见误区</h2>
+        <p>❌ 误区1：货币基金保本保收益 → 不保本，但风险极低<br>
+        ❌ 误区2：只看七日年化买基金 → 应看长期收益<br>
+        ❌ 误区3：随时买入都一样 → 15:00后买入等于下一个交易日<br>
+        ❌ 误区4：收益越高越好 → 过高可能伴随流动性风险<br>
+        ❌ 误区5：适合长期大额投资 → 更适合短期闲钱</p>
+    </div>
+
+    <!-- 七、5题即时测验 -->
+    <div class="card quiz-area">
+        <h2>📝 七、即时知识测验（5题）</h2>
+        <div class="question">
+            <p>1. 货币基金是否保本保收益？</p>
+            <input type="radio" name="q1" value="A"> A. 是 &nbsp;&nbsp;
+            <input type="radio" name="q1" value="B"> B. 否
+        </div>
+        <div class="question">
+            <p>2. 万份收益代表什么？</p>
+            <input type="radio" name="q2" value="A"> A. 1万元一天的收益 &nbsp;&nbsp;
+            <input type="radio" name="q2" value="B"> B. 1万元一年的收益
+        </div>
+        <div class="question">
+            <p>3. 货币基金主要投资于？</p>
+            <input type="radio" name="q3" value="A"> A. 股票 &nbsp;&nbsp;
+            <input type="radio" name="q3" value="B"> B. 低风险货币工具
+        </div>
+        <div class="question">
+            <p>4. 15:00后买入，哪天开始算收益？</p>
+            <input type="radio" name="q4" value="A"> A. 当天 &nbsp;&nbsp;
+            <input type="radio" name="q4" value="B"> B. 下一个交易日
+        </div>
+        <div class="question">
+            <p>5. 货币基金申购费是多少？</p>
+            <input type="radio" name="q5" value="A"> A. 0元 &nbsp;&nbsp;
+            <input type="radio" name="q5" value="B"> B. 1%
+        </div>
+        <button class="quiz-btn" onclick="checkTest()">提交答案并查看分数</button>
+        <div class="result" id="result"></div>
+    </div>
+
+    <!-- 八、趣味闯关互动（无留言） -->
+    <div class="card">
+        <h2>🎮 八、趣味互动 · 知识闯关大挑战</h2>
+        <div class="game-container">
+            <div class="game-info">
+                <span>关卡：<b id="guanqia">1</b></span>
+                <span>积分：<b id="jifen">0</b></span>
+                <span>进度：<b id="jindu">0/5</b></span>
+            </div>
+
+            <div class="game-question" id="gameQ">
+                <p id="qTitle">点击开始，挑战货币基金知识闯关！</p>
+                <div id="opts"></div>
+            </div>
+
+            <div class="game-btn-box">
+                <button class="start-btn" onclick="startGame()">开始闯关</button>
+                <button class="reset-btn" onclick="resetGame()">重新挑战</button>
+            </div>
+
+            <div class="game-result" id="gameResult"></div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // 基础测验判分函数
+    function checkTest() {
+        let score = 0;
+        const answer = ['B','A','B','B','A'];
+        for(let i=1;i<=5;i++){
+            let res = document.querySelector(`input[name="q${i}"]:checked`);
+            if(res && res.value === answer[i-1]) score += 20;
+        }
+        const dom = document.getElementById('result');
+        dom.style.display = 'block';
+        dom.innerHTML = `<strong>✅ 测验完成</strong><br><br>你的得分：${score} 分<br><br>正确答案：1.B  2.A  3.B  4.B  5.A`;
+    }
+
+    // 趣味闯关游戏函数
+    let nowQ = 0, gameScore = 0;
+    const questions = [
+        {q:"货币基金保本吗？",a:["保本","不保本"],right:1},
+        {q:"万份收益指？",a:["1万元1天收益","1万元1年收益"],right:0},
+        {q:"货币基金主要投资？",a:["股票","低风险货币工具"],right:1},
+        {q:"15点后买入哪天算收益？",a:["当天","下一交易日"],right:1},
+        {q:"货币基金申购费？",a:["0元","1%"],right:0}
+    ];
+
+    function startGame(){
+        nowQ=0;gameScore=0;
+        document.getElementById("jifen").innerText=0;
+        document.getElementById("guanqia").innerText=1;
+        document.getElementById("jindu").innerText="0/5";
+        document.getElementById("gameResult").innerText="";
+        showQ();
+    }
+
+    function showQ(){
+        if(nowQ>=questions.length){
+            document.getElementById("gameQ").innerHTML="<p>🎉 闯关完成！总分："+gameScore+"</p>";
+            document.getElementById("gameResult").innerHTML=gameScore>=80?"✅ 优秀！你已掌握货币基金知识！":"💡 继续学习，下次更棒！";
+            return;
+        }
+        let q = questions[nowQ];
+        document.getElementById("qTitle").innerText=q.q;
+        let opts = document.getElementById("opts");
+        opts.innerHTML="";
+        q.a.forEach((item,i)=>{
+            let div = document.createElement("div");
+            div.className="opt-item";
+            div.innerText=item;
+            div.onclick=()=>checkAnswer(i);
+            opts.appendChild(div);
+        })
+        document.getElementById("jindu").innerText=nowQ+1+"/5";
+    }
+
+    function checkAnswer(i){
+        let q=questions[nowQ];
+        let res=document.getElementById("gameResult");
+        if(i==q.right){
+            gameScore+=20;
+            res.innerText="✅ 回答正确！+20分";
+            res.className="game-result right";
+        }else{
+            res.innerText="❌ 回答错误，正确答案："+q.a[q.right];
+            res.className="game-result wrong";
+        }
+        document.getElementById("jifen").innerText=gameScore;
+        setTimeout(()=>{
+            nowQ++;
+            document.getElementById("guanqia").innerText=nowQ+1;
+            showQ();
+            res.innerText="";
+        },1200);
+    }
+
+    function resetGame(){
+        startGame();
+    }
+</script>
+</body>
+</html>
